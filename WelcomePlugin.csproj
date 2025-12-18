@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- ВЕРСИЮ подставь такую же, как у CounterStrikeSharp на сервере
+         (в панели у тебя что-то типа 1.0.34x) -->
+    <PackageReference Include="CounterStrikeSharp.API" Version="1.0.346" />
+  </ItemGroup>
+
+</Project>
